@@ -1,4 +1,3 @@
-
 NurseDAO is a decentralized autonomous organization (DAO) designed to create a fair and transparent system for nursing staff work allocation. This blockchain-based platform ensures equitable distribution of shifts, tracks staff qualifications and availability, and maintains transparent records of work assignments across healthcare facilities.
 
 ## System Architecture
